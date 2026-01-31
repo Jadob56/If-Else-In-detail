@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>ResultChecker</title>
+</head>
+<body>
+  <!-- Exercise-01 -->
+  <h1>Name Checking</h1>
+  <input type="text" id="name" placeholder="Enter your name">
+  <input type="number" id="age" placeholder="Enter your age">
+  <button onclick=" nameCheck()">Check</button>
+  <h1 id="NameOut"></h1>
+  <h2 id="printAge"></h2>
+  <script>
+    function nameCheck(){
+      let name = document.getElementById("name").value;
+      if (name ==="Pabitra"){
+        document.getElementById("NameOut").innerText = "Hello Pabitra";
+      } else{
+        document.getElementById("NameOut").innerText = "Who are you?";
+      }
+      let age = document.getElementById("age").value;
+      if(age>=18){
+        document.getElementById("printAge").innerText="Adult";
+      }else{
+        document.getElementById("printAge").innerText = "Child";
+      }
+    }
+  </script>
+
+  <!-- Exercise-02 -->
+  <p>Check The Result</p>
+  <input type="number" id="marks" placeholder="Enter Number">
+  <button onclick="checkResult()">Check</button>
+  <p id="showResult"></p>
+
+  <script>
+    function checkResult() {
+      let marks = document.getElementById("marks").value;
+      if(marks>=80){
+        document.getElementById("showResult").innerText = "A+";
+      } else if (marks>=60) {
+        document.getElementById("showResult").innerText ="A";
+      } else if(marks>=40){
+        document.getElementById("showResult").innerText ="Pass";
+      } else{
+        document.getElementById("showResult").innerText ="Fail";       
+      }
+    }
+  </script>
+
+  <!-- Exercise-03 -->
+    <h1>CheckNumber</h1>
+  <input type="number" id="Num" placeholder="Input Number">
+  <button onclick="checkNumber()">Check</button>
+  <h1 id="numIs"></h1>
+
+  <script>
+    function checkNumber(){
+      let Num = document.getElementById("Num").value;
+      if(Num<=10){
+        document.getElementById("numIs").innerText = "Small Number";
+      } else{
+        document.getElementById("numIs").innerText = "Big Number";
+      }
+    }
+  </script>
+
+  <!-- Exercise-04 -->
+<h1>Check Two Number</h1>
+<input type="number" id="Num1" placeholder="Enter First Number"><br>
+<input type="number" id="Num2" placeholder="Enter Second Number"><br>
+<button onclick="checkEqual()">Check</button>
+<p id="result"></p>
+
+  <script>
+    function checkEqual(){
+      let Num1 = document.getElementById("Num1").value;
+      let Num2 = document.getElementById("Num2").value;
+      if(Num1===Num2){
+        document.getElementById("result").innerText = "Equal";
+      }else{
+        document.getElementById("result").innerText = "Not Equal";
+      }
+    }
+  </script>
+
+  <!-- Exercise-05 -->
+  <h1>LogIn here</h1>
+  <input type="password" id="pass" placeholder="Enter Password">
+  <button onclick="checkPass()">Check</button>
+  <p id="showOutput"></p>
+
+  <Script>
+    function checkPass(){
+      let pass = document.getElementById("pass").value;
+      if(pass=== "1234"){
+        document.getElementById("showOutput").innerText = "Login Success";
+      } else {
+        document.getElementById("showOutput").innerHTML ="Wrong Password";
+      }
+    }
+  </Script>
+
+</body>
+</html>
